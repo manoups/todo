@@ -1,0 +1,9 @@
+{
+  "@class": "AddTask",
+  "projectId": "p1",
+  "taskId": "t1",
+  "details": {
+    "name": "Submit tutorial",
+    "deadline": "P30D"
+  }
+}

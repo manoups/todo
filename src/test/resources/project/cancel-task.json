@@ -1,0 +1,5 @@
+{
+  "@class": "CancelTask",
+  "projectId": "p1",
+  "taskId": "t1"
+}

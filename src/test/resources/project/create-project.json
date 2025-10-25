@@ -1,0 +1,8 @@
+{
+  "@class": "CreateProject",
+  "projectId": "p1",
+  "details": {
+    "name": "My first project",
+    "description": "Tutorial starter"
+  }
+}

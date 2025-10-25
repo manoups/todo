@@ -1,0 +1,8 @@
+{
+  "@class": "UpdateProject",
+  "projectId": "p1",
+  "details": {
+    "name": "Renamed project",
+    "description": "Tutorial starter"
+  }
+}
